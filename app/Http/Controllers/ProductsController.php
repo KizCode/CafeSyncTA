@@ -15,7 +15,7 @@ class ProductsController extends Controller
     {
         $products = Products::latest()->get();
 
-        return view('admin.product.index', compact('products'));
+        return view('admin.products.index', compact('products'));
     }
 
     /**
@@ -23,8 +23,14 @@ class ProductsController extends Controller
      */
     public function create()
     {
-        return view('admin.product.create');
+        $products = Products::query()
+            ->orderBy('name')
+            ->get(['name']);
+
+        return view('admin.products.create', compact('products'));
     }
+
+
 
     /**
      * Menyimpan produk baru ke database.

@@ -77,4 +77,31 @@ class ProductManagementTest extends TestCase
         $this->assertDatabaseMissing('products', ['id' => $product->id]);
         $this->assertDatabaseCount('product_recipes', 0);
     }
+
+    public function test_cashier_displays_active_products_and_hides_inactive_products(): void
+    {
+        $this->actingAs(User::factory()->create());
+
+        Product::create([
+            'name' => 'Kopi Susu',
+            'sku' => 'DR-001',
+            'category' => 'Minuman',
+            'selling_price' => 25000,
+            'is_active' => true,
+        ]);
+        Product::create([
+            'name' => 'Menu Nonaktif',
+            'sku' => 'DR-002',
+            'category' => 'Minuman',
+            'selling_price' => 20000,
+            'is_active' => false,
+        ]);
+
+        $this->get(route('cashier.index'))
+            ->assertOk()
+            ->assertSee('Kasir')
+            ->assertSee('Kopi Susu')
+            ->assertDontSee('Menu Nonaktif')
+            ->assertSee('Proses Pembayaran');
+    }
 }

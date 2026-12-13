@@ -137,8 +137,7 @@
                             @enderror
                         </div>
                         <div>
-                            <label for="current_stock" class="mb-1.5 block text-sm font-medium text-gray-700">Stok saat
-                                ini</label>
+                            <label for="current_stock" class="mb-1.5 block text-sm font-medium text-gray-700">Tambah Stok</label>
                             <input id="current_stock" name="current_stock" type="number"
                                 value="{{ old('current_stock', '0') }}" required min="0" step="0.01"
                                 inputmode="decimal"
@@ -147,19 +146,6 @@
                                 <p class="mt-1.5 text-sm text-rose-600">{{ $message }}</p>
                             @enderror
                         </div>
-
-                        <div>
-                            <label for="minimum_stock" class="mb-1.5 block text-sm font-medium text-gray-700">Stok
-                                minimum</label>
-                            <input id="minimum_stock" name="minimum_stock" type="number"
-                                value="{{ old('minimum_stock', '0') }}" required min="0" step="0.01"
-                                inputmode="decimal"
-                                class="block w-full rounded-lg border-gray-300 text-sm shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
-                            @error('minimum_stock')
-                                <p class="mt-1.5 text-sm text-rose-600">{{ $message }}</p>
-                            @enderror
-                        </div>
-
                         <div class="sm:col-span-2">
                             <label for="purchase_price" class="mb-1.5 block text-sm font-medium text-gray-700">Harga
                                 beli per satuan (Rp)</label>

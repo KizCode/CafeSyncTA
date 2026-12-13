@@ -18,7 +18,6 @@ return new class extends Migration
             $table->string('supplier')->nullable();
             $table->string('unit', 30);
             $table->decimal('current_stock', 12, 3)->default(0); // 3 desimal agar 0.018 kg (18 gram) tidak terbulatkan
-            $table->decimal('minimum_stock', 12, 3)->default(0); // 3 desimal untuk batas minimum stok
             $table->decimal('purchase_price', 12, 2)->default(0); // 2 desimal sudah pas untuk harga Rupiah
             $table->timestamps();
         });

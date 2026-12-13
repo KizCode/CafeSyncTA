@@ -40,7 +40,6 @@ class BahanBakuController extends Controller
             'supplier'       => ['nullable', 'string', 'max:255'],
             'unit'           => ['required', 'string', 'max:30'],
             'current_stock'  => ['required', 'numeric', 'min:0'],
-            'minimum_stock'  => ['required', 'numeric', 'min:0'],
             'purchase_price' => ['required', 'numeric', 'min:0'],
         ]);
 
@@ -116,7 +115,6 @@ class BahanBakuController extends Controller
             'supplier'       => ['nullable', 'string', 'max:255'],
             'unit'          => ['required', 'in:gram,kg,ml,liter,pcs,pack,botol'],
             'current_stock'  => ['required', 'numeric', 'min:0'],
-            'minimum_stock'  => ['required', 'numeric', 'min:0'],
             'purchase_price' => ['required', 'numeric', 'min:0'],
         ]);
 

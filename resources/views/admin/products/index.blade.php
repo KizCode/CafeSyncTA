@@ -45,11 +45,17 @@
                         <h3 class="text-lg font-semibold text-gray-900">Daftar Produk</h3>
                         <p class="mt-1 text-sm text-gray-500">HPP dihitung dari komposisi resep dan harga bahan baku.</p>
                     </div>
-                    <a href="{{ route('admin.products.create') }}"
-                        class="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
-                        <span aria-hidden="true">+</span>
-                        Tambah Produk
-                    </a>
+                    <div class="flex flex-col gap-2 sm:flex-row">
+                        <a href="{{ route('cashier.index') }}"
+                            class="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 shadow-sm transition hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+                            Buka Kasir
+                        </a>
+                        <a href="{{ route('admin.products.create') }}"
+                            class="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+                            <span aria-hidden="true">+</span>
+                            Tambah Produk
+                        </a>
+                    </div>
                 </div>
 
                 <div class="overflow-x-auto">

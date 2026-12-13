@@ -40,6 +40,23 @@
                 </a>
             </div>
 
+            {{-- <div class="mt-3 space-y-1">
+                <a href="{{ route('cashier.index') }}" @if (request()->routeIs('cashier.*')) aria-current="page" @endif
+                    @click="sidebarOpen = false" @class([
+                        'flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition',
+                        'bg-indigo-50 text-indigo-700' => request()->routeIs('cashier.*'),
+                        'text-gray-600 hover:bg-gray-50 hover:text-gray-900' => !request()->routeIs(
+                            'cashier.*'),
+                    ])>
+                    <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        aria-hidden="true">
+                        <path d="M3 4h18v16H3zM7 8h10M7 12h4m-4 4h10m3-8-3 3" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="1.8" />
+                    </svg>
+                    <span>{{ __('Kasir') }}</span>
+                </a>
+            </div> --}}
+
             <div class="mt-3 space-y-1">
                 <a href="{{ route('admin.users.index') }}" @if (request()->routeIs('admin.users.*')) aria-current="page" @endif
                     @click="sidebarOpen = false" @class([
